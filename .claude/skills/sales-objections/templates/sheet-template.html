@@ -1,0 +1,38 @@
+<!doctype html>
+<html dir="rtl" lang="he">
+<head>
+<meta charset="utf-8">
+<title>{{TITLE}}</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family={{FONT_QUERY}}&display=swap">
+<style>
+  @page { size: A4; margin: 12mm; }
+  * { box-sizing: border-box; margin: 0; }
+  body { font-family: {{FONT}}; color: {{INK}}; background: #fff; font-size: 12.5px; line-height: 1.45; }
+  .top { background: {{PRIMARY}}; color: {{PRIMARY_INK}}; padding: 14px 18px; border-radius: 10px; margin-bottom: 12px; }
+  .top .brand { font-size: 12px; opacity: .85; }
+  .top h1 { font-size: 22px; font-weight: 800; }
+  .top .sub { font-size: 12px; opacity: .9; }
+  .card { border: 1px solid #ddd; border-radius: 10px; padding: 10px 14px; margin-bottom: 9px; break-inside: avoid; }
+  .head { display: flex; justify-content: space-between; align-items: baseline; }
+  .cat { font-size: 16px; font-weight: 800; }
+  .count { font-weight: 700; color: {{PRIMARY}}; }
+  .bar { height: 6px; background: {{PAPER}}; border-radius: 3px; margin: 5px 0 7px; }
+  .bar i { display: block; height: 100%; background: {{PRIMARY}}; border-radius: 3px; }
+  .said { background: {{PAPER}}; padding: 5px 9px; border-radius: 6px; margin-bottom: 6px; }
+  .said q { font-weight: 600; }
+  .steps div { margin-bottom: 2px; }
+  .steps b { color: {{PRIMARY}}; margin-left: 4px; }
+  .early { border-right: 4px solid {{PRIMARY}}; padding: 8px 12px; background: {{PAPER}}; border-radius: 6px; font-weight: 600; }
+  @media screen { body { max-width: 800px; margin: 24px auto; padding: 0 16px; } }
+</style>
+</head>
+<body>
+  <div class="top">
+    <div class="brand">{{BRAND}}</div>
+    <h1>{{TITLE}}</h1>
+    <div class="sub">{{SUB}}</div>
+  </div>
+{{CARDS}}
+  <div class="early">מוקדם בשיחה: {{EARLY}}</div>
+</body>
+</html>
